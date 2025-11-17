@@ -1,16 +1,26 @@
 ayo (test)
 
 
+# General Syntax
+
+syntax
+
+
+# Control Flow
+
+control flow
+
+
 # Uniform Variables
+
+Uniform variables are defined by the parser, similar to that in a shader program. They take form of `v.blablabla` or `variable.blablabla`.
+
+`v.emitter_bla` is unique to every emitter, and `v.particle_bla` is unique to every particle.
 
 Cooler BBS had added a lot more variables about the state of the partices system, including emitter and particle attributes.
 
-``` psudo C++
+```psudo C++
 void uniforms() {
-    // uniform variables are defined by the compiler (parser)
-    // v.blabla is equivalent to variable.blabla
-    // the v.particle_bla variables are unique to every variable
-    // v.emitter_blabla are unique to every emitter
     // here are all the variables we have:
     variable.particle_init_x
     variable.particle_init_y
@@ -30,7 +40,7 @@ void uniforms() {
     variable.particle_vy
     variable.particle_vz
     variable.particle_velocity // current velocity
-    variable.particle_offset // init velocity
+    variable.particle_offset // initial velocity
     variable.particle_collisions // number of collisions the particle has made
 
     variable.emitter_age
@@ -48,7 +58,7 @@ void uniforms() {
     variable.emitter_x // global position
     variable.emitter_y
     variable.emitter_z
-    variable.emitter_displacement // displacement from (0,0,0)
+    variable.emitter_displacement // distance from world origin
     variable.emitter_rx
     variable.emitter_ry
     variable.emitter_rz
