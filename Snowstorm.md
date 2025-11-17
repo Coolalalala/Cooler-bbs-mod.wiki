@@ -20,8 +20,8 @@ Uniform variables are defined by the parser, similar to that in a shader program
 Cooler BBS had added a lot more variables about the state of the partices system, including emitter and particle attributes.
 
 ```psudo C++
+// here are all the variables we have:
 void uniforms() {
-    // here are all the variables we have:
     variable.particle_init_x
     variable.particle_init_y
     variable.particle_init_z
@@ -63,5 +63,21 @@ void uniforms() {
     variable.emitter_ry
     variable.emitter_rz
     variable.emitter_pcount // number of particles
+    variable.emitter_vx // velocity in world space
+    variable.emitter_vy // found by using the current location and subtracting the previous location
+    variable.emitter_vz
+    variable.emitter_velocity
 }
 ```
+
+
+# Parallel Processing
+
+Parallel processing can be enabled in the particle settings with a toggle. After toggling, reload the particle.
+
+In parallel mode, parallel ghfghfhjgfhghjjgjkhkhjjpbib
+
+
+# Technical Differences
+
+The vanilla BBS snowstorm uses the forward Euler integrator for particle motion in dynamic mode. In Cooler BBS, it is changed to be using the whole-step Verlet method to provide more stability over the position integration step. This means that the specific behavior of particles might be different from vanilla. There is currently no plan to make this an optional feature.
