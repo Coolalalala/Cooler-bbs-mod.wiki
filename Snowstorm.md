@@ -5,7 +5,7 @@ ayo (test)
 
 Cooler BBS had added a lot more variables about the state of the partices system, including emitter and particle attributes.
 
-```
+``` psudo C++
 void uniforms() {
     // uniform variables are defined by the compiler (parser)
     // v.blabla is equivalent to variable.blabla
