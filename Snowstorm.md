@@ -3,13 +3,44 @@ ayo (test)
 
 # General Syntax
 
-syntax
+``` psudo C++
+// by default, any undefined values or errors are treated as 0
+var1 = math.ln(-1.0);
+var2 = 1.0 / 0.0;
+var3 = math.sqrt(-1.0);
+return var0 + var1 + var2 + var3; // returns 0.0
 
+// variables are local to each code block: {code}
+var1 = 1.0;
+{ var2 = 2.0; }
+var1; // equals 1.0
+var2; // equals 0.0
+
+// variables can only store numbers, not strings
+var = "hello";
+hello = var;
+return hello; // returns 0.0
+```
 
 # Control Flow
 
-control flow
+``` psudo C++
+// we can use if-statements and loops:
+if (condition == 1.0) {
+    return 1.0;
+} // else isnt implemented yet  :pensive:
 
+// while statements are really similar to if-statements
+while (var < 10.0) {
+    var = var + 1.0;
+} // when the loop is executed more than 2^31 times, the console will explode with logs (your game instance is save tho, probably)
+
+// for loops are also similar to while loops
+// we use commas to separate the arguements, since ";" will be recognized as a new line
+for (i = 0.0, i < 10.0, i = i + 1.0) {
+    var = var + i
+} // be careful with the increment and conditional terms! Their validity are not checked in compiling, and the console explodes similar to while loops
+```
 
 # Uniform Variables
 
@@ -19,7 +50,7 @@ Uniform variables are defined by the parser, similar to that in a shader program
 
 Cooler BBS had added a lot more variables about the state of the partices system, including emitter and particle attributes.
 
-```psudo C++
+``` psudo C++
 // here are all the variables we have:
 void uniforms() {
     variable.particle_init_x
@@ -62,7 +93,7 @@ void uniforms() {
     variable.emitter_rx
     variable.emitter_ry
     variable.emitter_rz
-    variable.emitter_pcount // number of particles
+    variable.emitter_pcount // number of particles alive
     variable.emitter_vx // velocity in world space
     variable.emitter_vy // found by using the current location and subtracting the previous location
     variable.emitter_vz
@@ -70,13 +101,13 @@ void uniforms() {
 }
 ```
 
-
 # Parallel Processing
 
-Parallel processing can be enabled in the particle settings with a toggle. After toggling, reload the particle.
+Parallel processing can be enabled in the particle settings with a toggle. After toggling, reload the particle to see it take effect.
 
-In parallel mode, parallel ghfghfhjgfhghjjgjkhkhjjpbib
+In parallel mode, it parallels and save performance.
 
+Race condition yadayada.
 
 # Technical Differences
 
