@@ -109,6 +109,6 @@ In parallel mode, it parallels and save performance.
 
 Race condition yadayada.
 
-# Technical Differences
+# Integrator
 
-The vanilla BBS snowstorm uses the forward Euler integrator for particle motion in dynamic mode. In Cooler BBS, it is changed to be using the whole-step Verlet method to provide more stability over the position integration step. This means that the specific behavior of particles might be different from vanilla. There is currently no plan to make this an optional feature.
+The vanilla BBS snowstorm uses the forward Euler integrator for particle motion in dynamic mode. In Cooler BBS, you can choose from whole step Verlet, Runge-Kutta 4th, and forward Euler. This provides more stability over motion integration dependent on the use case.
