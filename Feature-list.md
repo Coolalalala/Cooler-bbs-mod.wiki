@@ -16,4 +16,5 @@
 
 
 # Shader Forms
-- Added light morph
+- Added light forms
+- Added custom composite, geometry and compute shader forms
