@@ -65,7 +65,7 @@ void main() {
 ```
 
 G-buffer fragment
-```
+``` glsl
 #version 330 compatibility
 
 in vec2 texcoord;
