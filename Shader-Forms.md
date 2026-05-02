@@ -79,6 +79,13 @@ void main() {
 }
 ```
 
+## Added uniforms
+
+In order to incoorperate BBS into the shader code, some extra uniforms are added.
+
+- `uniform mat4 modelPose` - transforms from eye position to view position
+- `uniform mat4 modelPoseInverse` - transforms from view position to eye position
+
 ## Custom Buffers
 
 SSBO forms and image texture forms serve as ways to store persistent data from the shader, useful for time dependent effects, for example TAA or simulations. Note that newer GLSL version is required to utilize these features, see Iris wiki ([SSBOs](https://shaders.properties/current/reference/buffers/ssbo/) and [custom images](https://shaders.properties/current/reference/buffers/custom_images/)) for more detail.
