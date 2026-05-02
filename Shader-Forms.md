@@ -16,7 +16,7 @@ At this stage, nothing happens since the shaders are empty.
 
 Shader forms execute GLSL code as a shader at the desired rendering stage. For details on shader code, see [Iris Wiki](https://shaders.properties/). Shader code for each form are defined in `vertex shader`, `geometry shader` and `fragment shader`, or simply `compute shader` in the case of a compute shader form.
 
-The composite shader form renders a full screen quad, the G-buffer shader form renders its body part (currently supports only external models and GL vertex form), and the compute shader form invokes a compute pass.
+The composite shader form renders a full screen quad, the G-buffer shader form renders its body parts (currently supports only external models and GL vertex form), and the compute shader form invokes a compute pass.
 
 Here are simple example shaders:
 
