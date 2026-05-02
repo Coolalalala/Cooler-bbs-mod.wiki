@@ -81,4 +81,4 @@ void main() {
 
 ## Custom Buffers
 
-SSBO forms and image texture forms serve as ways to store persistent data from the shader, useful for time dependent effects, for example TAA or simulations. Note that newer GLSL version is required to utilize these features, see Iris wiki ([SSBOs](https://shaders.properties/current/reference/buffers/ssbo/) and [custom image](https://shaders.properties/current/reference/buffers/custom_images/)) for more detail.
+SSBO forms and image texture forms serve as ways to store persistent data from the shader, useful for time dependent effects, for example TAA or simulations. Note that newer GLSL version is required to utilize these features, see Iris wiki ([SSBOs](https://shaders.properties/current/reference/buffers/ssbo/) and [custom images](https://shaders.properties/current/reference/buffers/custom_images/)) for more detail.
